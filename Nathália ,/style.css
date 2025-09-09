@@ -1,0 +1,34 @@
+body{
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin-top: 50px;
+    background-color: #f0f0f0;
+}
+
+#lampada{
+    width: 150px;
+    height: 150px;
+    margin: 30px auto;
+    border-radius: 50%;
+    background-color: #444;
+    box-shadow: 0 0 20px #00000050;
+    transition: backgraund-color 0.3s, box-shadow 0.3s;
+}
+
+#lampada.acesa{
+    background-color: yellow;
+    box-shadow: 0 0 60px yellow;
+}
+button{
+    margin: 5px;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    background-color: #333;
+    color: white;
+}
+button.hover{
+    background-color: #555;
+}

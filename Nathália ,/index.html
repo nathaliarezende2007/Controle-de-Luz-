@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Controle de Luz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Controle de Luz</h1>
+
+    <div id="lampada"></div>
+<button onclick="acender()">Acender</button>
+<button onclick="apagar()">Apagar</button>
+<button onclick="aternar()">Alternar</button>
+<script>
+    const lampada = document.getElementById("lampada");
+    function acender(){
+        lampada.classList.add("acesa");
+    }
+    function apagar(){
+        lampada.classList.remove("acesa");
+    }
+    function aternar(){
+        lampada.classList.toggle("acesa");
+    }
+</script>
+</body>
+</html>
